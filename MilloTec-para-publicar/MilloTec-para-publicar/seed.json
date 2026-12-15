@@ -1,0 +1,527 @@
+[
+ {
+  "id": 1,
+  "n": "Galax S25",
+  "c": "movil",
+  "p": 999,
+  "d": "Pantalla 6,2\" · 256 GB",
+  "i": "📱",
+  "l": "Smartphone de gama alta con pantalla AMOLED de 120 Hz, triple cámara y batería para todo el día. Carga rápida de 45 W.",
+  "s": [
+   "Pantalla 6,2\" AMOLED",
+   "256 GB de almacenamiento",
+   "Batería 4.500 mAh",
+   "Garantía 3 años"
+  ]
+ },
+ {
+  "id": 2,
+  "n": "Pixelo 9",
+  "c": "movil",
+  "p": 649,
+  "d": "Cámara dual · 128 GB",
+  "i": "📱",
+  "l": "Móvil equilibrado con una cámara excelente de noche, software limpio y 7 años de actualizaciones.",
+  "s": [
+   "Pantalla 6,1\" OLED",
+   "128 GB de almacenamiento",
+   "Doble cámara 50 MP",
+   "Garantía 3 años"
+  ]
+ },
+ {
+  "id": 3,
+  "n": "Nova 14",
+  "c": "portatil",
+  "p": 749,
+  "d": "16 GB RAM · 512 GB SSD",
+  "i": "💻",
+  "l": "Portátil ligero de 14\" para trabajo y estudio. Arranca en segundos y dura hasta 12 horas con una carga.",
+  "s": [
+   "Pantalla 14\" Full HD",
+   "16 GB RAM",
+   "SSD 512 GB",
+   "Peso 1,3 kg"
+  ]
+ },
+ {
+  "id": 4,
+  "n": "Forja Gamer 16",
+  "c": "portatil",
+  "p": 1299,
+  "d": "RTX · 32 GB RAM",
+  "i": "💻",
+  "l": "Portátil gaming con tarjeta gráfica dedicada, pantalla de 165 Hz y refrigeración reforzada.",
+  "s": [
+   "Pantalla 16\" 165 Hz",
+   "32 GB RAM",
+   "SSD 1 TB",
+   "Gráfica RTX dedicada"
+  ]
+ },
+ {
+  "id": 5,
+  "n": "Sonico Pro",
+  "c": "audio",
+  "p": 149,
+  "d": "Cancelación de ruido",
+  "i": "🎧",
+  "l": "Auriculares inalámbricos con cancelación activa de ruido y 30 horas de autonomía.",
+  "s": [
+   "Bluetooth 5.3",
+   "30 h de batería",
+   "Cancelación activa",
+   "Micrófono con reducción de ruido"
+  ]
+ },
+ {
+  "id": 6,
+  "n": "Barra Beat",
+  "c": "audio",
+  "p": 119,
+  "d": "Altavoz Bluetooth 20 W",
+  "i": "🔊",
+  "l": "Altavoz portátil resistente al agua, con graves potentes y 15 horas de música.",
+  "s": [
+   "Potencia 20 W",
+   "Resistente al agua IP67",
+   "15 h de batería",
+   "Bluetooth 5.2"
+  ]
+ },
+ {
+  "id": 7,
+  "n": "Cámara Hogar 2K",
+  "c": "hogar",
+  "p": 39,
+  "d": "Visión nocturna · Wi-Fi",
+  "i": "📷",
+  "l": "Cámara de vigilancia 2K con detección de movimiento, audio bidireccional y visión nocturna.",
+  "s": [
+   "Resolución 2K",
+   "Visión nocturna",
+   "Wi-Fi 2,4 GHz",
+   "Compatible con asistentes de voz"
+  ]
+ },
+ {
+  "id": 8,
+  "n": "Enchufe Smart x4",
+  "c": "hogar",
+  "p": 29,
+  "d": "Control por app y voz",
+  "i": "🔌",
+  "l": "Pack de 4 enchufes inteligentes. Programa horarios y controla el consumo desde el móvil.",
+  "s": [
+   "Pack de 4 unidades",
+   "Control por app y voz",
+   "Medidor de consumo",
+   "Máx. 16 A"
+  ]
+ },
+ {
+  "id": 9,
+  "n": "Galaxo A56",
+  "c": "movil",
+  "p": 379,
+  "d": "Pantalla 6,6\" · 128 GB",
+  "i": "📱",
+  "l": "Gama media con pantalla grande de 120 Hz, buena batería y resistencia al agua IP67. El equilibrio perfecto calidad-precio.",
+  "s": [
+   "Pantalla 6,6\" AMOLED 120 Hz",
+   "128 GB de almacenamiento",
+   "Batería 5.000 mAh",
+   "Resistente al agua IP67"
+  ]
+ },
+ {
+  "id": 10,
+  "n": "Plegable Flip Z",
+  "c": "movil",
+  "p": 1099,
+  "d": "Pantalla plegable · 512 GB",
+  "i": "📱",
+  "l": "Móvil plegable de bolsillo con pantalla exterior para notificaciones y bisagra reforzada para miles de aperturas.",
+  "s": [
+   "Pantalla interior 6,7\" plegable",
+   "Pantalla exterior 3,4\"",
+   "512 GB de almacenamiento",
+   "Garantía 3 años"
+  ]
+ },
+ {
+  "id": 11,
+  "n": "Nova Air 13",
+  "c": "portatil",
+  "p": 999,
+  "d": "Ultraligero · 1 kg",
+  "i": "💻",
+  "l": "Portátil de aluminio de solo 1 kg, sin ventiladores y totalmente silencioso, con hasta 18 horas de batería.",
+  "s": [
+   "Pantalla 13,6\" 2.5K",
+   "16 GB RAM",
+   "SSD 512 GB",
+   "Peso 1 kg"
+  ]
+ },
+ {
+  "id": 12,
+  "n": "Estudio 15 Pro",
+  "c": "portatil",
+  "p": 1549,
+  "d": "Pantalla OLED · 32 GB RAM",
+  "i": "💻",
+  "l": "Portátil para creadores con pantalla OLED calibrada de fábrica, procesador de alto rendimiento y lector de tarjetas SD.",
+  "s": [
+   "Pantalla 15,6\" OLED 3K",
+   "32 GB RAM",
+   "SSD 1 TB",
+   "Lector de tarjetas SD"
+  ]
+ },
+ {
+  "id": 13,
+  "n": "Sonico Buds 2",
+  "c": "audio",
+  "p": 89,
+  "d": "Auriculares True Wireless",
+  "i": "🎧",
+  "l": "Auriculares de botón con cancelación de ruido, estuche de carga inalámbrica y resistencia al sudor para hacer deporte.",
+  "s": [
+   "Cancelación activa de ruido",
+   "8 h + 24 h con estuche",
+   "Resistentes al sudor IPX4",
+   "Carga inalámbrica"
+  ]
+ },
+ {
+  "id": 14,
+  "n": "Barra Cine 5.1",
+  "c": "audio",
+  "p": 329,
+  "d": "Barra de sonido con subwoofer",
+  "i": "🔊",
+  "l": "Barra de sonido 5.1 con subwoofer inalámbrico. Diálogos claros y graves que llenan el salón.",
+  "s": [
+   "Sonido 5.1 · 400 W",
+   "Subwoofer inalámbrico",
+   "HDMI eARC",
+   "Bluetooth y Wi-Fi"
+  ]
+ },
+ {
+  "id": 15,
+  "n": "Robot Aspira S8",
+  "c": "hogar",
+  "p": 299,
+  "d": "Aspira y friega · mapeo láser",
+  "i": "🤖",
+  "l": "Robot aspirador y fregasuelos con mapeo láser de la casa, zonas prohibidas desde la app y vaciado automático.",
+  "s": [
+   "Navegación láser LiDAR",
+   "Succión 5.000 Pa",
+   "Friega con mopa",
+   "Control por app y voz"
+  ]
+ },
+ {
+  "id": 16,
+  "n": "Bombilla Color x3",
+  "c": "hogar",
+  "p": 34,
+  "d": "16 millones de colores",
+  "i": "💡",
+  "l": "Pack de 3 bombillas inteligentes E27 regulables. Crea ambientes, programa rutinas y apágalas desde el sofá.",
+  "s": [
+   "Pack de 3 · rosca E27",
+   "Luz blanca y de color",
+   "Equivale a 75 W",
+   "Compatible con asistentes de voz"
+  ]
+ },
+ {
+  "id": 17,
+  "n": "Tablo 11",
+  "c": "tablet",
+  "p": 429,
+  "d": "Pantalla 11\" · 128 GB",
+  "i": "📲",
+  "l": "Tablet de 11\" con pantalla de 90 Hz y cuatro altavoces. Ideal para series, estudiar y videollamadas.",
+  "s": [
+   "Pantalla 11\" 2K 90 Hz",
+   "128 GB de almacenamiento",
+   "4 altavoces",
+   "Batería 8.000 mAh"
+  ]
+ },
+ {
+  "id": 18,
+  "n": "Tablo Pro 13",
+  "c": "tablet",
+  "p": 899,
+  "d": "Pantalla 13\" OLED · lápiz incluido",
+  "i": "📲",
+  "l": "Tablet profesional con pantalla OLED, lápiz de precisión incluido y teclado opcional para usarla como portátil.",
+  "s": [
+   "Pantalla 13\" OLED 120 Hz",
+   "256 GB de almacenamiento",
+   "Lápiz incluido",
+   "Compatible con teclado"
+  ]
+ },
+ {
+  "id": 19,
+  "n": "Tablo Kids 8",
+  "c": "tablet",
+  "p": 149,
+  "d": "Funda antigolpes · control parental",
+  "i": "📲",
+  "l": "Tablet de 8\" para los más pequeños con funda acolchada, control parental y contenido educativo preinstalado.",
+  "s": [
+   "Pantalla 8\" HD",
+   "64 GB de almacenamiento",
+   "Funda antigolpes",
+   "Control parental"
+  ]
+ },
+ {
+  "id": 20,
+  "n": "Pulso Watch 6",
+  "c": "reloj",
+  "p": 279,
+  "d": "GPS · ECG · AMOLED",
+  "i": "⌚",
+  "l": "Reloj inteligente con GPS, electrocardiograma, medición del sueño y más de 100 modos deportivos.",
+  "s": [
+   "Pantalla 1,4\" AMOLED",
+   "GPS integrado",
+   "ECG y oxígeno en sangre",
+   "Batería 3 días"
+  ]
+ },
+ {
+  "id": 21,
+  "n": "Pulso Band 9",
+  "c": "reloj",
+  "p": 49,
+  "d": "Pulsera de actividad · 14 días",
+  "i": "⌚",
+  "l": "Pulsera ligera que cuenta pasos, mide el pulso y el sueño, y dura dos semanas con una carga.",
+  "s": [
+   "Pantalla 1,6\" AMOLED",
+   "14 días de batería",
+   "Resistente al agua 5 ATM",
+   "Pulso y sueño"
+  ]
+ },
+ {
+  "id": 22,
+  "n": "Trail Explorer",
+  "c": "reloj",
+  "p": 449,
+  "d": "Reloj outdoor · mapas",
+  "i": "⌚",
+  "l": "Reloj robusto para montaña con mapas offline, linterna integrada y batería de hasta 3 semanas.",
+  "s": [
+   "Mapas offline",
+   "GPS multibanda",
+   "Linterna LED",
+   "Batería 21 días"
+  ]
+ },
+ {
+  "id": 23,
+  "n": "Consola Nexo",
+  "c": "gaming",
+  "p": 499,
+  "d": "4K · 1 TB",
+  "i": "🎮",
+  "l": "Consola de nueva generación con juegos en 4K a 120 fps, carga casi instantánea y retrocompatibilidad.",
+  "s": [
+   "4K hasta 120 fps",
+   "SSD 1 TB",
+   "Mando inalámbrico incluido",
+   "Wi-Fi 6"
+  ]
+ },
+ {
+  "id": 24,
+  "n": "Nexo Portátil",
+  "c": "gaming",
+  "p": 349,
+  "d": "Consola híbrida · pantalla 7\"",
+  "i": "🎮",
+  "l": "Juega en la tele o donde quieras: consola híbrida con pantalla OLED de 7\" y mandos desmontables.",
+  "s": [
+   "Pantalla 7\" OLED",
+   "64 GB ampliables",
+   "Modo TV y portátil",
+   "Mandos desmontables"
+  ]
+ },
+ {
+  "id": 25,
+  "n": "Mando Pro Elite",
+  "c": "gaming",
+  "p": 79,
+  "d": "Mando inalámbrico con levas",
+  "i": "🕹️",
+  "l": "Mando con levas traseras programables, gatillos ajustables y 40 horas de batería. Compatible con PC y consola.",
+  "s": [
+   "Bluetooth y USB-C",
+   "4 levas programables",
+   "40 h de batería",
+   "Compatible PC y consola"
+  ]
+ },
+ {
+  "id": 26,
+  "n": "Visio OLED 55\"",
+  "c": "tv",
+  "p": 1199,
+  "d": "OLED 4K · 120 Hz",
+  "i": "📺",
+  "l": "Televisor OLED con negros perfectos, Dolby Vision y modo juego de 120 Hz. Smart TV con todas las apps.",
+  "s": [
+   "55\" OLED 4K",
+   "120 Hz · HDMI 2.1",
+   "Dolby Vision y Atmos",
+   "Smart TV"
+  ]
+ },
+ {
+  "id": 27,
+  "n": "Visio LED 43\"",
+  "c": "tv",
+  "p": 329,
+  "d": "4K HDR · Smart TV",
+  "i": "📺",
+  "l": "Televisor 4K de 43\" para el dormitorio o la cocina, con HDR y asistente de voz integrado.",
+  "s": [
+   "43\" LED 4K",
+   "HDR10",
+   "Smart TV con voz",
+   "3 HDMI"
+  ]
+ },
+ {
+  "id": 28,
+  "n": "Monitor Curvo 34\"",
+  "c": "tv",
+  "p": 449,
+  "d": "Ultrapanorámico · 165 Hz",
+  "i": "🖥️",
+  "l": "Monitor curvo ultrapanorámico ideal para multitarea y juegos, con 165 Hz y conexión USB-C con carga.",
+  "s": [
+   "34\" WQHD curvo",
+   "165 Hz · 1 ms",
+   "USB-C 90 W",
+   "Altura regulable"
+  ]
+ },
+ {
+  "id": 29,
+  "n": "Lente Mirrorless Z",
+  "c": "foto",
+  "p": 1299,
+  "d": "24 MP · vídeo 4K",
+  "i": "📸",
+  "l": "Cámara sin espejo de fotograma completo con enfoque automático por seguimiento de ojos y vídeo 4K a 60 fps.",
+  "s": [
+   "Sensor 24 MP full frame",
+   "Vídeo 4K 60 fps",
+   "Estabilizador en cuerpo",
+   "Objetivo 28-70 mm incluido"
+  ]
+ },
+ {
+  "id": 30,
+  "n": "Dron Aero Mini",
+  "c": "foto",
+  "p": 459,
+  "d": "Vídeo 4K · 249 g",
+  "i": "🚁",
+  "l": "Dron plegable de menos de 250 g con cámara 4K estabilizada, 34 minutos de vuelo y vuelta automática a casa.",
+  "s": [
+   "Cámara 4K HDR",
+   "249 g · sin licencia",
+   "34 min de vuelo",
+   "Vuelta a casa automática"
+  ]
+ },
+ {
+  "id": 31,
+  "n": "Acción Cam 5",
+  "c": "foto",
+  "p": 229,
+  "d": "Sumergible · 5K",
+  "i": "📸",
+  "l": "Cámara de acción sumergible hasta 10 m con estabilización extrema y doble pantalla para grabarte a ti mismo.",
+  "s": [
+   "Vídeo 5K",
+   "Sumergible 10 m",
+   "Estabilización avanzada",
+   "Doble pantalla"
+  ]
+ },
+ {
+  "id": 32,
+  "n": "Cargador GaN 65 W",
+  "c": "accesorios",
+  "p": 39,
+  "d": "3 puertos · carga rápida",
+  "i": "🔌",
+  "l": "Cargador compacto de 65 W con 2 USB-C y 1 USB-A. Carga portátil, móvil y reloj a la vez.",
+  "s": [
+   "65 W GaN",
+   "2 USB-C + 1 USB-A",
+   "Plegable",
+   "Tamaño de bolsillo"
+  ]
+ },
+ {
+  "id": 33,
+  "n": "Batería Externa 20K",
+  "c": "accesorios",
+  "p": 45,
+  "d": "20.000 mAh · 30 W",
+  "i": "🔋",
+  "l": "Batería externa de 20.000 mAh para cargar el móvil hasta 4 veces, con pantalla que indica la carga restante.",
+  "s": [
+   "20.000 mAh",
+   "Carga rápida 30 W",
+   "USB-C entrada/salida",
+   "Indicador digital"
+  ]
+ },
+ {
+  "id": 34,
+  "n": "Funda Magnética",
+  "c": "accesorios",
+  "p": 19,
+  "d": "Antigolpes · carga inalámbrica",
+  "i": "📦",
+  "l": "Funda transparente con imanes para carga inalámbrica y esquinas reforzadas contra caídas.",
+  "s": [
+   "Imanes integrados",
+   "Esquinas reforzadas",
+   "No amarillea",
+   "Compatible con carga inalámbrica"
+  ]
+ },
+ {
+  "id": 35,
+  "n": "Teclado Mecánico K2",
+  "c": "accesorios",
+  "p": 89,
+  "d": "Inalámbrico · retroiluminado",
+  "i": "⌨️",
+  "l": "Teclado mecánico compacto inalámbrico con retroiluminación y conexión a 3 dispositivos a la vez.",
+  "s": [
+   "Interruptores mecánicos",
+   "Bluetooth y USB-C",
+   "3 dispositivos",
+   "Retroiluminación RGB"
+  ]
+ }
+]

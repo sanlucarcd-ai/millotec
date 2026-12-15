@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciar sesión · MilloTec</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script type="module" src="/js/paginas/login.js"></script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="acceso">
+    <aside class="acceso__lado">
+      <h2>Bienvenido de nuevo.</h2>
+      <ul id="ventajas-cuenta"></ul>
+    </aside>
+
+    <div class="acceso__principal">
+      <div class="acceso__caja">
+        <h1>Iniciar sesión</h1>
+        <p class="acceso__sub">Entra con el correo y la contraseña de tu cuenta.</p>
+
+        <form class="formulario" id="form-login" novalidate>
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="pass">Contraseña</label>
+            <div class="con-ojo">
+              <input id="pass" name="pass" type="password" autocomplete="current-password" required>
+              <button class="ojo" type="button" aria-pressed="false" aria-controls="pass">Mostrar</button>
+            </div>
+          </div>
+          <div class="acceso__fila">
+            <label class="casilla"><input type="checkbox" name="recordar" checked><span>Mantener la sesión iniciada</span></label>
+          </div>
+          <button class="boton boton--ancho" type="submit">Iniciar sesión</button>
+          <p class="campo__ayuda">¿Has olvidado la contraseña? Escríbenos desde <a href="/contacto.html">contacto</a> y te ayudamos a recuperarla.</p>
+        </form>
+
+        <p class="acceso__cambio">¿Es tu primera compra? <a href="/registro.html" id="ir-registro">Crea una cuenta</a></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="pie"></div>
+</body>
+</html>

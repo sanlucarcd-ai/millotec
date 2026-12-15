@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tienda · MilloTec</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script type="module" src="/js/paginas/tienda.js"></script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="seccion contenedor">
+    <h1 id="titulo">Todos los productos</h1>
+    <div class="tienda">
+      <aside class="filtros" aria-label="Filtros">
+        <div class="campo">
+          <label for="buscar">Buscar</label>
+          <input id="buscar" type="search" placeholder="Nombre o característica" autocomplete="off">
+        </div>
+        <div>
+          <h2>Categorías</h2>
+          <ul class="lista-cats" id="categorias"></ul>
+        </div>
+      </aside>
+
+      <section aria-labelledby="titulo">
+        <div class="barra-tienda">
+          <p class="texto-suave" id="contador" aria-live="polite"></p>
+          <div class="campo">
+            <label for="orden">Ordenar</label>
+            <select id="orden">
+              <option value="relevancia">Recomendados</option>
+              <option value="precio-asc">Precio: de menor a mayor</option>
+              <option value="precio-desc">Precio: de mayor a menor</option>
+              <option value="nombre">Nombre</option>
+            </select>
+          </div>
+        </div>
+        <div class="rejilla" id="productos"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="pie"></div>
+</body>
+</html>

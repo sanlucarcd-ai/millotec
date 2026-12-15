@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · MilloTec</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script type="module" src="/js/paginas/registro.js"></script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="acceso">
+    <aside class="acceso__lado">
+      <h2>Tu cuenta te ahorra tiempo en cada compra.</h2>
+      <ul id="ventajas-cuenta"></ul>
+    </aside>
+
+    <div class="acceso__principal">
+      <div class="acceso__caja">
+        <h1>Crear cuenta</h1>
+        <p class="acceso__sub">Solo te pedimos lo necesario para enviarte los pedidos.</p>
+
+        <form class="formulario" id="form-registro" novalidate>
+          <fieldset class="grupo">
+            <legend>Tus datos</legend>
+            <div class="fila-campos">
+              <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" autocomplete="given-name" required maxlength="60">
+              </div>
+              <div class="campo">
+                <label for="apellidos">Apellidos <small>(opcional)</small></label>
+                <input id="apellidos" name="apellidos" autocomplete="family-name" maxlength="80">
+              </div>
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono <small>(opcional, para el repartidor)</small></label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="20"
+                     pattern="\+?[\d\s\-]{9,20}" data-patron="Escribe un teléfono de al menos 9 cifras.">
+            </div>
+          </fieldset>
+
+          <fieldset class="grupo">
+            <legend>Datos de acceso</legend>
+            <div class="campo">
+              <label for="email">Correo electrónico</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+              <p class="campo__ayuda">Lo usarás para iniciar sesión y te enviaremos ahí las confirmaciones.</p>
+            </div>
+            <div class="campo">
+              <label for="pass">Contraseña</label>
+              <div class="con-ojo">
+                <input id="pass" name="pass" type="password" autocomplete="new-password" required aria-describedby="requisitos">
+                <button class="ojo" type="button" aria-pressed="false" aria-controls="pass">Mostrar</button>
+              </div>
+              <ul class="requisitos" id="requisitos">
+                <li data-regla="largo">8 caracteres o más</li>
+                <li data-regla="letra">Una letra</li>
+                <li data-regla="numero">Un número</li>
+              </ul>
+            </div>
+            <div class="campo">
+              <label for="repetir">Repite la contraseña</label>
+              <div class="con-ojo">
+                <input id="repetir" name="repetir" type="password" autocomplete="new-password" required>
+                <button class="ojo" type="button" aria-pressed="false" aria-controls="repetir">Mostrar</button>
+              </div>
+            </div>
+          </fieldset>
+
+          <label class="casilla">
+            <input type="checkbox" name="acepto" required>
+            <span>He leído y acepto las condiciones de venta y la política de privacidad.</span>
+          </label>
+
+          <button class="boton boton--ancho" type="submit">Crear cuenta</button>
+        </form>
+
+        <p class="acceso__cambio">¿Ya tienes cuenta? <a href="/login.html" id="ir-login">Inicia sesión</a></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="pie"></div>
+</body>
+</html>

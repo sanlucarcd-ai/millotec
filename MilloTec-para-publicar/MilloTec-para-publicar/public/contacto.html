@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · MilloTec</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script type="module" src="/js/paginas/contacto.js"></script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="seccion contenedor">
+    <div class="dos-columnas">
+      <div>
+        <h1>Contacto</h1>
+        <p class="texto-suave">¿Dudas con un producto, un pedido o tu cuenta? Escríbenos y te respondemos en menos de 24 horas laborables.</p>
+        <div class="datos-contacto">
+          <div><h3>Pedidos</h3><p>Indica el número de pedido (empieza por MT- o VLT-) para que podamos localizarlo antes.</p></div>
+          <div id="envios"><h3>Envíos y devoluciones</h3><p>Envío gratis desde 50 €; por debajo cuesta 4,95 €. Tienes 14 días desde que lo recibes para devolverlo.</p></div>
+          <div><h3>Garantía</h3><p>3 años en todos los productos.</p></div>
+        </div>
+      </div>
+
+      <section class="panel" aria-labelledby="t-form">
+        <h2 id="t-form">Envíanos un mensaje</h2>
+        <form class="formulario" id="form-contacto" novalidate>
+          <div class="fila-campos">
+            <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required maxlength="80"></div>
+            <div class="campo"><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="120"></div>
+          </div>
+          <div class="campo"><label for="texto">Mensaje</label><textarea id="texto" name="texto" required maxlength="3000"></textarea></div>
+          <div><button class="boton" type="submit">Enviar mensaje</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div id="pie"></div>
+</body>
+</html>

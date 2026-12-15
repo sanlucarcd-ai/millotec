@@ -1,0 +1,93 @@
+/* ==========================================================
+   MilloTec · base: colores, tipografía y reglas generales
+   ========================================================== */
+:root {
+  --papel: #f2f4f7;
+  --superficie: #ffffff;
+  --tinta: #101a2e;
+  --tinta-suave: #5a6478;
+  --linea: #d7dce5;
+  --cobalto: #1f4fe0;
+  --cobalto-hondo: #163aa8;
+  --ambar: #f5a400;
+  --ok: #157a4a;
+  --ok-fondo: #e1f4ea;
+  --error: #c02a2a;
+  --error-fondo: #fde8e8;
+
+  /* Un color por categoría: ayuda a reconocerlas en toda la tienda */
+  --cat-movil: #dce6ff;
+  --cat-portatil: #e8e0ff;
+  --cat-audio: #fff0c7;
+  --cat-hogar: #d8f1e3;
+  --cat-tablet: #d6f2f7;
+  --cat-reloj: #ffe1e6;
+  --cat-gaming: #f0dcff;
+  --cat-tv: #dde3ee;
+  --cat-foto: #ffe6d3;
+  --cat-accesorios: #ecf3cf;
+
+  --letra: "Avenir Next", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --letra-titulo: "Avenir Next", "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+
+  --r-peq: 6px;
+  --r-med: 12px;
+  --r-gran: 22px;
+  --ancho: 1180px;
+  --velo: rgba(242, 244, 247, .6);
+  --sombra: 0 1px 0 rgba(16, 26, 46, .06), 0 8px 24px -12px rgba(16, 26, 46, .18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --papel: #0d1424; --superficie: #151f35; --tinta: #e8edf6; --tinta-suave: #9aa6bd; --linea: #2a3652;
+    --cobalto: #6d91ff; --cobalto-hondo: #a9bfff; --ok: #5fd39a; --ok-fondo: #12301f; --error: #ff8a8a; --error-fondo: #3a1717;
+    --cat-movil: #1d2b55; --cat-portatil: #2a2250; --cat-audio: #3a3014; --cat-hogar: #15372a;
+    --velo: rgba(8, 12, 26, .62);
+    --cat-tablet: #123a44; --cat-reloj: #431d27; --cat-gaming: #36194a; --cat-tv: #232c3d; --cat-foto: #432714; --cat-accesorios: #2c3615;
+  }
+}
+:root[data-theme="dark"] {
+  --papel: #0d1424; --superficie: #151f35; --tinta: #e8edf6; --tinta-suave: #9aa6bd; --linea: #2a3652;
+  --cobalto: #6d91ff; --cobalto-hondo: #a9bfff; --ok: #5fd39a; --ok-fondo: #12301f; --error: #ff8a8a; --error-fondo: #3a1717;
+  --cat-movil: #1d2b55; --cat-portatil: #2a2250; --cat-audio: #3a3014; --cat-hogar: #15372a;
+    --velo: rgba(8, 12, 26, .62);
+    --cat-tablet: #123a44; --cat-reloj: #431d27; --cat-gaming: #36194a; --cat-tv: #232c3d; --cat-foto: #432714; --cat-accesorios: #2c3615;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--papel); }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: transparent; color: var(--tinta);
+  font: 400 1rem/1.55 var(--letra);
+}
+main { flex: 1; }
+
+/* Fondo: imagen llamativa difuminada, fija detrás de todo, con un velo para que el texto se lea bien */
+body::before, body::after { content: ""; position: fixed; z-index: -1; pointer-events: none; }
+body::before { inset: -60px; background: #2a1a6e url("/img/fondo.jpg") center / cover no-repeat; filter: blur(16px) saturate(1.2); }
+body::after { inset: 0; background: var(--velo); }
+img { max-width: 100%; display: block; }
+a { color: var(--cobalto); text-underline-offset: 3px; }
+a:hover { color: var(--cobalto-hondo); }
+button, input, select, textarea { font: inherit; color: inherit; }
+
+h1, h2, h3 { font-family: var(--letra-titulo); line-height: 1.12; margin: 0 0 .5em; letter-spacing: -.02em; }
+h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 800; letter-spacing: -.035em; }
+h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); font-weight: 750; }
+h3 { font-size: 1.125rem; font-weight: 700; letter-spacing: -.01em; }
+p { margin: 0 0 1em; max-width: 68ch; }
+
+:focus-visible { outline: 3px solid var(--cobalto); outline-offset: 2px; border-radius: 4px; }
+.oculto-visual { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+.contenedor { width: min(100% - 32px, var(--ancho)); margin-inline: auto; }
+.seccion { padding-block: clamp(32px, 6vw, 64px); }
+.texto-suave { color: var(--tinta-suave); }
+.precio { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

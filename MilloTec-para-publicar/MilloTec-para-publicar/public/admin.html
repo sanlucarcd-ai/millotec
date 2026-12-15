@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel de administración · MilloTec</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script type="module" src="/js/paginas/admin.js"></script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="seccion contenedor">
+    <h1>Panel de administración</h1>
+    <div class="cuenta">
+      <nav class="lateral" aria-label="Secciones del panel">
+        <a href="#resumen">Resumen</a>
+        <a href="#productos">Productos</a>
+        <a href="#pedidos">Pedidos</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#mensajes">Mensajes</a>
+        <hr>
+        <a href="/cuenta.html">Mi cuenta</a>
+      </nav>
+
+      <div class="cuenta__contenido">
+        <section id="resumen" data-vista hidden>
+          <div class="cifras" id="cifras"></div>
+          <div class="panel">
+            <h2>Últimos pedidos</h2>
+            <div id="ultimos"></div>
+          </div>
+        </section>
+
+        <section id="productos" data-vista hidden>
+          <div class="cabecera-seccion">
+            <h2>Productos</h2>
+            <button class="boton" type="button" id="nuevo">Añadir producto</button>
+          </div>
+          <div class="tabla-envoltorio"><table>
+            <thead><tr><th></th><th>Nombre</th><th>Categoría</th><th>Precio</th><th><span class="oculto-visual">Acciones</span></th></tr></thead>
+            <tbody id="tabla-productos"></tbody>
+          </table></div>
+        </section>
+
+        <section id="pedidos" data-vista hidden>
+          <h2>Pedidos</h2>
+          <div class="tabla-envoltorio"><table>
+            <thead><tr><th>Pedido</th><th>Fecha</th><th>Cliente</th><th>Productos</th><th>Total</th><th>Estado</th></tr></thead>
+            <tbody id="tabla-pedidos"></tbody>
+          </table></div>
+        </section>
+
+        <section id="clientes" data-vista hidden>
+          <h2>Clientes</h2>
+          <div class="tabla-envoltorio"><table>
+            <thead><tr><th>Nombre</th><th>Correo</th><th>Teléfono</th><th>Alta</th><th>Pedidos</th><th>Rol</th></tr></thead>
+            <tbody id="tabla-clientes"></tbody>
+          </table></div>
+        </section>
+
+        <section id="mensajes" data-vista hidden>
+          <h2>Mensajes de contacto</h2>
+          <div id="lista-mensajes"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="dialogo-producto" aria-labelledby="t-dialogo">
+    <form class="formulario" id="form-producto" novalidate>
+      <div class="dialogo__cab">
+        <h2 id="t-dialogo">Producto</h2>
+        <button class="boton boton--secundario boton--peq" type="button" data-cerrar>Cerrar</button>
+      </div>
+      <div class="dialogo__cuerpo formulario">
+        <div class="fila-campos">
+          <div class="campo"><label for="p-n">Nombre</label><input id="p-n" name="n" required maxlength="120"></div>
+          <div class="campo"><label for="p-c">Categoría</label><select id="p-c" name="c" required></select></div>
+        </div>
+        <div class="fila-campos">
+          <div class="campo"><label for="p-p">Precio (€)</label><input id="p-p" name="p" type="number" min="0" step="0.01" required></div>
+          <div class="campo"><label for="p-i">Icono <small>(si no hay foto)</small></label><input id="p-i" name="i" maxlength="8"></div>
+        </div>
+        <div class="campo"><label for="p-d">Resumen corto</label><input id="p-d" name="d" required maxlength="200" placeholder="Ej.: 16 GB RAM · 512 GB SSD"></div>
+        <div class="campo"><label for="p-l">Descripción</label><textarea id="p-l" name="l" required maxlength="2000"></textarea></div>
+        <div class="campo">
+          <label for="p-s">Características <small>(una por línea)</small></label>
+          <textarea id="p-s" name="s"></textarea>
+        </div>
+        <div class="campo">
+          <label for="p-img">Foto <small>(JPG, PNG o WEBP, menos de 1 MB)</small></label>
+          <input id="p-img" type="file" accept="image/jpeg,image/png,image/webp">
+          <label class="casilla" id="quitar-foto" hidden><input type="checkbox" name="quitarFoto"><span>Quitar la foto actual</span></label>
+        </div>
+      </div>
+      <div class="dialogo__pie">
+        <button class="boton boton--secundario" type="button" data-cerrar>Cancelar</button>
+        <button class="boton" type="submit">Guardar producto</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="pie"></div>
+</body>
+</html>

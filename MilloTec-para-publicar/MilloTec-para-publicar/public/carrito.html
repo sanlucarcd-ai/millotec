@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrito · MilloTec</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/componentes.css">
+  <link rel="stylesheet" href="/css/paginas.css">
+  <script type="module" src="/js/paginas/carrito.js"></script>
+</head>
+<body>
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="seccion contenedor">
+    <h1>Carrito</h1>
+    <ol class="pasos" aria-label="Pasos de la compra">
+      <li id="paso-1" aria-current="step">Revisa el carrito</li>
+      <li id="paso-2">Envío y pago</li>
+      <li id="paso-3">Confirmación</li>
+    </ol>
+
+    <!-- Paso 1 y 2: carrito y datos de envío -->
+    <div class="caja" id="vista-compra">
+      <div class="cuenta__contenido">
+        <section class="panel" aria-labelledby="t-productos">
+          <h2 id="t-productos">Productos</h2>
+          <div id="lineas"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="t-envio" id="seccion-envio">
+          <h2 id="t-envio">Envío y pago</h2>
+          <p class="aviso aviso--info" id="aviso-sesion" hidden>
+            <a href="/login.html?volver=/carrito.html">Inicia sesión</a> para rellenar tus datos automáticamente y guardar el pedido en tu cuenta. También puedes comprar sin cuenta.
+          </p>
+          <form class="formulario" id="form-pedido" novalidate>
+            <fieldset class="grupo">
+              <legend>¿Quién lo recibe?</legend>
+              <div class="fila-campos">
+                <div class="campo">
+                  <label for="nombre">Nombre y apellidos</label>
+                  <input id="nombre" name="nombre" autocomplete="name" required maxlength="80">
+                </div>
+                <div class="campo">
+                  <label for="email">Correo electrónico</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+                </div>
+              </div>
+              <div class="campo">
+                <label for="dir">Dirección completa</label>
+                <input id="dir" name="dir" autocomplete="street-address" required maxlength="200" placeholder="Calle, número, piso, código postal y ciudad">
+              </div>
+              <label class="casilla" id="casilla-guardar" hidden>
+                <input type="checkbox" name="guardarDir" checked><span>Guardar esta dirección en mi cuenta</span>
+              </label>
+            </fieldset>
+
+            <fieldset class="grupo" id="grupo-metodo">
+              <legend>Forma de pago</legend>
+              <div class="metodos">
+                <label class="metodo"><input type="radio" name="metodo" value="tarjeta" checked><span>Tarjeta</span></label>
+                <label class="metodo"><input type="radio" name="metodo" value="paypal"><span>PayPal</span></label>
+                <label class="metodo"><input type="radio" name="metodo" value="bizum"><span>Bizum</span></label>
+              </div>
+              <p class="campo__ayuda" id="nota-pago"></p>
+            </fieldset>
+
+            <button class="boton boton--ancho" type="submit" id="boton-pagar">Pagar</button>
+          </form>
+        </section>
+      </div>
+
+      <aside class="panel resumen" aria-labelledby="t-resumen">
+        <h2 id="t-resumen">Resumen</h2>
+        <dl id="totales"></dl>
+        <p class="campo__ayuda" id="texto-envio"></p>
+        <div class="barra-envio" aria-hidden="true"><span id="barra-envio"></span></div>
+        <a class="boton boton--secundario boton--ancho" href="/tienda.html">Seguir comprando</a>
+      </aside>
+    </div>
+
+    <!-- Carrito vacío -->
+    <div class="vacio" id="vista-vacia" hidden>
+      <h2>Tu carrito está vacío</h2>
+      <p class="texto-suave">Añade productos desde la tienda y aparecerán aquí.</p>
+      <a class="boton" href="/tienda.html">Ir a la tienda</a>
+    </div>
+
+    <!-- Paso 3: confirmación -->
+    <div class="panel confirmacion" id="vista-hecho" hidden aria-live="polite"></div>
+  </main>
+
+  <div id="pie"></div>
+</body>
+</html>

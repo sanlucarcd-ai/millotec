@@ -1,0 +1,12 @@
+{
+  "name": "millotec-shop",
+  "version": "2.0.0",
+  "description": "Tienda de electrónica con servidor Node.js y base de datos SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "admin": "node scripts/crear-admin.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED"
+}
